@@ -1,0 +1,46 @@
+{
+  "name": "@seellm/vercel-middleware",
+  "version": "0.1.0",
+  "description": "SeeLLM AI crawler and referral telemetry for Vercel and Next.js middleware.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "prepublishOnly": "npm run typecheck"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "vercel",
+    "nextjs",
+    "middleware",
+    "ai",
+    "analytics",
+    "ai-visibility",
+    "crawler",
+    "seellm"
+  ],
+  "author": "SeeLLM",
+  "license": "MIT",
+  "peerDependencies": {
+    "next": ">=13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "next": "^16.1.1",
+    "typescript": "^5.6.2",
+    "vitest": "^4.1.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seellm/vercel-middleware"
+  },
+  "homepage": "https://seellm.com/vercel-ai-traffic"
+}
